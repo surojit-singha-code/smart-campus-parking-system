@@ -66,12 +66,6 @@ const ViewSlots = ({ navigate }) => {
                         </div>
                     ))}
                 </div>
-                {/* PAGINATION */}
-                <div style={{ display: "flex", justifyContent: "center", gap: 8, marginTop: 24 }}>
-                    {["←", "1", "2", "3", "→"].map((p, i) => (
-                        <button key={i} style={{ width: 36, height: 36, borderRadius: 8, border: "none", cursor: "pointer", background: p === "1" ? "#4F46E5" : "#1F2937", color: p === "1" ? "#fff" : C.textSecondary, fontWeight: 500, fontSize: 13 }}>{p}</button>
-                    ))}
-                </div>
             </div>
         </PageWrapper>
     );

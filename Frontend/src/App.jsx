@@ -64,40 +64,7 @@ const App = () => {
 
     return (
         <>
-            <div className="dev-nav">
-                <p style={{ fontSize: 10, color: "#6B7280", marginBottom: 8, textTransform: "uppercase", letterSpacing: "0.08em", fontWeight: 600, flexShrink: 0, marginTop: 6 }}>🧭 Page Navigator:</p>
-                {[
-                    { label: "🏠 Landing", page: "landing" },
-                    { label: "🔐 Login", page: "login" },
-                    { label: "📝 Register", page: "register" },
-                    { label: "📊 Dashboard", page: "dashboard" },
-                    { label: "🅿️ View Slots", page: "slots" },
-                    { label: "📋 Book Slot", page: "book-slot" },
-                    { label: "📚 My Bookings", page: "bookings" },
-                    { label: "🧾 Booking Detail", page: "booking-detail" },
-                    { label: "👷 Staff Dash", page: "staff-dashboard" },
-                    { label: "🚗 Check-in", page: "staff-checkin" },
-                    { label: "🚪 Check-out", page: "staff-checkout" },
-                    { label: "⏱ Active Sessions", page: "staff-sessions" },
-                    { label: "🛡 Admin Dash", page: "admin-dashboard" },
-                    { label: "🅿️ Manage Slots", page: "admin-slots" },
-                    { label: "📋 All Bookings", page: "admin-bookings" },
-                    { label: "📊 All Sessions", page: "admin-sessions" },
-                    { label: "💰 Pricing", page: "admin-pricing" },
-                    { label: "👥 Users", page: "admin-users" },
-                    { label: "📈 Revenue", page: "admin-revenue" },
-                    { label: "🚫 403", page: "unauthorized" },
-                    { label: "❓ 404", page: "not-found" },
-                ].map((item, i) => (
-                    <button
-                        key={i}
-                        onClick={() => navigate(item.page)}
-                        className={page === item.page ? "active" : ""}
-                    >
-                        {item.label}
-                    </button>
-                ))}
-            </div>
+
             {routes[page] || <NotFoundPage navigate={navigate} />}
         </>
     );

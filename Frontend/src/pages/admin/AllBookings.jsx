@@ -81,15 +81,6 @@ const AllBookings = ({ navigate }) => {
                             ))}
                         </tbody>
                     </table>
-                    {/* PAGINATION */}
-                    <div style={{ padding: "14px 20px", borderTop: `1px solid ${C.border}`, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                        <span style={{ color: C.textMuted, fontSize: 13 }}>Showing 1-5 of 124 bookings</span>
-                        <div style={{ display: "flex", gap: 6 }}>
-                            {["←", "1", "2", "3", "...", "13", "→"].map((p, i) => (
-                                <button key={i} style={{ width: 32, height: 32, borderRadius: 6, border: "none", cursor: "pointer", background: p === "1" ? "#4F46E5" : "#1F2937", color: p === "1" ? "#fff" : C.textSecondary, fontSize: 13 }}>{p}</button>
-                            ))}
-                        </div>
-                    </div>
                 </div>
             </div>
         </PageWrapper>

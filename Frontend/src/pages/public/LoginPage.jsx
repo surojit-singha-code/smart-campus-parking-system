@@ -76,9 +76,9 @@ const LoginPage = ({ navigate }) => {
                     <div style={{ background: "rgba(31,41,55,0.5)", border: `1px solid ${C.border}`, borderRadius: 10, padding: 16, marginBottom: 20 }}>
                         <p style={{ color: C.textSecondary, fontSize: 12, fontWeight: 600, marginBottom: 10 }}>Demo Accounts</p>
                         {[
-                            { role: "Admin", email: "admin@parksmart.com" },
-                            { role: "Staff", email: "staff@parksmart.com" },
-                            { role: "User", email: "user@parksmart.com" },
+                            { role: "Admin", email: "admin@parking.com" },
+                            { role: "Staff", email: "staff@parking.com" },
+                            { role: "User", email: "user@parking.com" },
                         ].map(d => (
                             <div key={d.role} style={{ display: "flex", justifyContent: "space-between", fontSize: 12, marginBottom: 4 }}>
                                 <span style={{ color: C.textMuted }}>{d.role}:</span>
