@@ -1,3 +1,4 @@
+
 # Full Stack Parking - Smart Campus Parking System
 
 **Full Stack Parking** is a comprehensive, modern Web Application designed to solve the parking management challenges within large campuses or corporate environments. By leveraging a robust Role-Based Access Control (RBAC) mechanism, this system seamlessly bridges the gap between administrators, who manage the infrastructure, and users, who rely on it for their daily parking needs. 
@@ -110,3 +111,7 @@ Full Stack Parking/
     ├── package.json         # Frontend dependencies and scripts
     └── vite.config.js       # Vite bundler configuration
 ```
+=======
+# smart-campus-parking-system
+Smart Campus Parking System is a full-stack web application that enables users to book and manage parking slots efficiently. Built using Node.js, Express.js, and MongoDB, the system provides real-time parking availability, booking management, and an admin dashboard to automate campus parking operations.
+
